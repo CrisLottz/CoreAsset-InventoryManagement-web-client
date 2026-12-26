@@ -1,25 +1,39 @@
-<p align="center"> 
-  <img src="public/favicon.svg" width="80" alt="CoreAsset Logo" />
+<p align="center">
+  <img src="docs/brand/coreasset_logo_512.png" alt="The CoreAsset logo: a striped box with an eye at the corner where its faces meet" width="140">
 </p>
 
 <h1 align="center">CoreAsset — Inventory Management Web Client</h1>
 
 <p align="center">
-  <strong>White-Label Administration Panel · Asset Tracking · Role-Based Access Control</strong>
+  <b>A white-label administration panel for asset inventories.</b><br>
+  Asset tracking, dynamic categories and role-based access control,<br>
+  on top of the <a href="https://github.com/CrisLottz/CoreAsset-InventoryManagement-headless-api">CoreAsset headless API</a>.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Astro-6.4-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img alt="license: proprietary" src="https://img.shields.io/badge/license-proprietary-8C1D33?style=flat-square">
+  <a href="#soc-2--owasp-compliance"><img alt="SOC 2: aligned" src="https://img.shields.io/badge/SOC%202-aligned-8C1D33?style=flat-square"></a>
+  <a href="#soc-2--owasp-compliance"><img alt="OWASP: Top 10" src="https://img.shields.io/badge/OWASP-Top%2010-8C1D33?style=flat-square"></a>
+  <a href="#accessibility-as-a-structural-security-metric"><img alt="WCAG: 2.1 AA" src="https://img.shields.io/badge/WCAG-2.1%20AA-8C1D33?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/License-Proprietary-red?style=flat-square" alt="License" />
-  <img src="https://img.shields.io/badge/SOC_2-Aligned-green?style=flat-square" alt="SOC 2" />
-  <img src="https://img.shields.io/badge/OWASP-Top_10-orange?style=flat-square" alt="OWASP" />
-  <img src="https://img.shields.io/badge/WCAG-2.1_AA-blue?style=flat-square" alt="WCAG 2.1" />
+  <a href="https://astro.build"><img alt="Astro" src="https://img.shields.io/badge/Astro-2A2E35?style=for-the-badge&logo=astro&logoColor=ECE7DC"></a>
+  <a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-2A2E35?style=for-the-badge&logo=react&logoColor=ECE7DC"></a>
+  <a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2A2E35?style=for-the-badge&logo=typescript&logoColor=ECE7DC"></a>
+  <a href="https://tailwindcss.com"><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-2A2E35?style=for-the-badge&logo=tailwindcss&logoColor=ECE7DC"></a>
+</p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#architecture">Architecture</a> ·
+  <a href="#security-standards--compliance">Security</a> ·
+  <a href="#uiux-design-system">Design system</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
+</p>
+
+<p align="center">
+  <b>English</b> · <a href="#tabla-de-contenidos">Español</a>
 </p>
 
 ---
@@ -372,27 +386,41 @@ All commands are executed from the project root:
 <!-- ═══════════════════════════════════════════════════════════════════════ -->
 
 <p align="center">
-  <img src="public/favicon.svg" width="80" alt="CoreAsset Logo" />
+  <img src="docs/brand/coreasset_logo_512.png" alt="El logo de CoreAsset: una caja a franjas con un ojo en la esquina donde se juntan sus caras" width="140">
 </p>
 
 <h1 align="center">CoreAsset — Inventory Management Web Client</h1>
 
 <p align="center">
-  <strong>Panel de Administración White-Label · Rastreo de Activos · Control de Acceso Basado en Roles</strong>
+  <b>Un panel de administración white-label para inventarios de activos.</b><br>
+  Rastreo de activos, categorías dinámicas y control de acceso por roles,<br>
+  sobre la <a href="https://github.com/CrisLottz/CoreAsset-InventoryManagement-headless-api">API headless de CoreAsset</a>.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Astro-6.4-BC52EE?style=for-the-badge&logo=astro&logoColor=white" alt="Astro" />
-  <img src="https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/TypeScript-Strict-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img alt="licencia: propietaria" src="https://img.shields.io/badge/licencia-propietaria-8C1D33?style=flat-square">
+  <img alt="SOC 2: alineado" src="https://img.shields.io/badge/SOC%202-alineado-8C1D33?style=flat-square">
+  <img alt="OWASP: Top 10" src="https://img.shields.io/badge/OWASP-Top%2010-8C1D33?style=flat-square">
+  <img alt="WCAG: 2.1 AA" src="https://img.shields.io/badge/WCAG-2.1%20AA-8C1D33?style=flat-square">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Licencia-Propietaria-red?style=flat-square" alt="Licencia" />
-  <img src="https://img.shields.io/badge/SOC_2-Alineado-green?style=flat-square" alt="SOC 2" />
-  <img src="https://img.shields.io/badge/OWASP-Top_10-orange?style=flat-square" alt="OWASP" />
-  <img src="https://img.shields.io/badge/WCAG-2.1_AA-blue?style=flat-square" alt="WCAG 2.1" />
+  <a href="https://astro.build"><img alt="Astro" src="https://img.shields.io/badge/Astro-2A2E35?style=for-the-badge&logo=astro&logoColor=ECE7DC"></a>
+  <a href="https://react.dev"><img alt="React" src="https://img.shields.io/badge/React-2A2E35?style=for-the-badge&logo=react&logoColor=ECE7DC"></a>
+  <a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-2A2E35?style=for-the-badge&logo=typescript&logoColor=ECE7DC"></a>
+  <a href="https://tailwindcss.com"><img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-2A2E35?style=for-the-badge&logo=tailwindcss&logoColor=ECE7DC"></a>
+</p>
+
+<p align="center">
+  <a href="#instalación">Instalación</a> ·
+  <a href="#arquitectura">Arquitectura</a> ·
+  <a href="#estándares-de-seguridad-y-cumplimiento">Seguridad</a> ·
+  <a href="#sistema-de-diseño-uiux">Sistema de diseño</a> ·
+  <a href="CHANGELOG.md">Changelog (en inglés)</a>
+</p>
+
+<p align="center">
+  <a href="#table-of-contents">English</a> · <b>Español</b>
 </p>
 
 ---
@@ -412,7 +440,7 @@ All commands are executed from the project root:
 - [Sistema de Diseño UI/UX](#sistema-de-diseño-uiux)
 - [Prerrequisitos](#prerrequisitos)
 - [Configuración de Entorno](#configuración-de-entorno)
-- [Instalación](#instalación-1)
+- [Instalación](#instalación)
 - [Estructura del Proyecto](#estructura-del-proyecto)
 - [Comandos Disponibles](#comandos-disponibles)
 
