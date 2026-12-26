@@ -746,19 +746,19 @@ Todos los comandos se ejecutan desde la raíz del proyecto:
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/workforce-management"><img src="https://raw.githubusercontent.com/CrisLottz/workforce-management/main/docs/brand/workforce-management_social_preview.jpg" alt="Workforce Management"></a><br>
+      <a href="https://github.com/CrisLottz/workforce-management"><b>Workforce Management</b></a><br>
+      Marcaje con foto, turnos de la semana y reportes de asistencia, en tu propio servidor.
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/nexus-affiliate-gateway"><img src="https://raw.githubusercontent.com/CrisLottz/nexus-affiliate-gateway/main/docs/brand/nexus-affiliate-gateway_social_preview.jpg" alt="Nexus Affiliate Gateway"></a><br>
+      <a href="https://github.com/CrisLottz/nexus-affiliate-gateway"><b>Nexus Affiliate Gateway</b></a><br>
+      Un enlace para cada promotor y un ranking en vivo de los leads que trae.
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/CrisLottz/app-walkthrough-skill"><img src="https://raw.githubusercontent.com/CrisLottz/app-walkthrough-skill/main/docs/brand/app-walkthrough-skill_social_preview.jpg" alt="App Walkthrough Skill"></a><br>
       <a href="https://github.com/CrisLottz/app-walkthrough-skill"><b>App Walkthrough Skill</b></a><br>
       Tu agente de IA graba un video demo narrado de tu app web.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/CrisLottz/wayfinder"><img src="https://raw.githubusercontent.com/CrisLottz/wayfinder/main/docs/brand/wayfinder_social_preview.jpg" alt="Wayfinder"></a><br>
-      <a href="https://github.com/CrisLottz/wayfinder"><b>Wayfinder</b></a><br>
-      Un agente de voz local para Windows: pregúntale dónde está algo y te lo muestra.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/CrisLottz/vaultscapes"><img src="https://raw.githubusercontent.com/CrisLottz/vaultscapes/main/docs/brand/vaultscapes_social_preview.jpg" alt="Vaultscapes"></a><br>
-      <a href="https://github.com/CrisLottz/vaultscapes"><b>Vaultscapes</b></a><br>
-      Tu vault de Obsidian como galaxia, cerebro o cuadro sinóptico.
     </td>
   </tr>
 </table>
