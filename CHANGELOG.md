@@ -7,6 +7,7 @@ Newest first. The commits hold the detail. No version has been tagged yet, so ev
 ### December 2026
 
 - The README opens with the project's logo, badges and links.
+- The logo and the social preview card have a style of their own: the racks of a data centre (#72).
 
 ### July 2026
 
